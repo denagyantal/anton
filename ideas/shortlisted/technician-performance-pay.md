@@ -4,7 +4,7 @@ description: Real-time commission and performance pay dashboard for field servic
 type: shortlisted
 ---
 
-# Technician Performance Pay Tracking — Score: 80/105
+# Technician Performance Pay Tracking — Score: 87/105
 
 **Verdict**: BUILD
 **Tier**: 1 (Strong Opportunity)
@@ -106,3 +106,4 @@ DASHP ($100K ARR, 1 founder) built exactly this for pest control commission trac
 |------|-------|---------|-------|
 | 2026-11-01 | 80/105 | trends-2026-11-01 | First identified — ShareWillow $8.5M + 8x growth = institutional validation; DASHP $100K ARR = micro-niche proof; white space = GorillaDesk/PestPac users not served by ShareWillow; GorillaDesk integration as wedge; $49-99/mo or $149-249 LTD; pest control as first niche |
 | 2026-11-28 | 85/105 | trends-2026-11-28 | ↑5: SINGLE-source INSTITUTIONAL VALIDATION — Trends: ShareWillow $8.5M seed (Lerer Hippeau) + 8x revenue growth + techs earned $2M in performance pay in Sept 2026 alone = highest-ever funding validation for this idea; Quinn $4M seed (Kalos Ventures) for AI workforce OS for skilled trades (mobile training + compliance + skills tracking) Nov 2026; both raised in 2026 within 2 months = category confirmation; ShareWillow specifically targets ServiceTitan/Jobber/HCP integration layer; white space: 1-5 tech shops currently using Jobber ($49-200/mo) where ShareWillow doesn't focus; Jobber webhook-based tech earnings dashboard = $29-49/mo add-on = confirmed unbuilt; score bumped 80→85 on institutional validation; Sources: alleywatch.com/2026/10/sharewillow, kalosventures.com/blog/why-we-invested-in-quinn |
+| 2026-12-02 | 87/105 | trends-2026-12-02 | ↑2: SINGLE-source — Trends: ShareWillow $8.5M (Lerer Hippeau) reconfirmed; Dalton Mills $9.2M trades workforce platform; 1.7M unfilled skilled trades jobs/year through 2035 = structural labor shortage = performance pay tools gain urgency; technician retention framing strengthened = $29-49/mo Jobber webhook add-on positioning intact; Sources: trends-2026-12-02 |

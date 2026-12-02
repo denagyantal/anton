@@ -1,6 +1,6 @@
 # Simple Invoicing for Freelancers
 
-**Evaluation Score**: 76/105
+**Evaluation Score**: 78/105
 **Verdict**: BUILD
 
 ## One-Line Pitch
@@ -46,3 +46,4 @@ Send beautiful invoices in 30 seconds with automatic late payment reminders and 
 | 2026-03-17 | 80/105 | reddit, hn-indiehackers, competitor-analysis, trends | Full re-evaluation across all raw data (Feb 21 - Mar 17) |
 | 2026-03-18 | 76/105 | reddit, hn-indiehackers, competitor-analysis, trends | Re-evaluation with Mar 17-18 data: Self-hosted invoicing variant stronger; anti-subscription signal growing; crowded market limits upside |
 | 2026-03-21 | 76/105 | hn-indiehackers | Contractor project tracker/invoicing in hn-indiehackers-2026-03-21 |
+| 2026-12-02 | 78/105 | reddit-2026-12-02 | ↑2: SINGLE-source — Reddit: QBO at $140/mo + QBO Desktop at $1,150/year = strong anti-subscription sentiment; $11K MRR invoicing-only tool validated; freelancer demand for simple flat-rate invoicing reconfirmed; QB Replacement framing = clear positioning; Sources: reddit-2026-12-02 |
