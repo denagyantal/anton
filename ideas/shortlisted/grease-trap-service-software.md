@@ -4,7 +4,7 @@ description: Route management + FOG compliance log + automatic regulatory report
 type: shortlisted
 ---
 
-# Grease Trap Service Compliance Software — Score: 83/105
+# Grease Trap Service Compliance Software — Score: 85/105
 
 **Verdict**: BUILD
 **Tier**: 1 (Strong Opportunity)
@@ -93,3 +93,4 @@ The compliance PDF generation is the differentiator — build a template for the
 | Date | Score | Sources | Notes |
 |------|-------|---------|-------|
 | 2026-11-28 | 83/105 | trends-2026-11-28 | First identified — Trends: RouteHouse 17 trade editions (septic, grease trap, standby power, generator rental, portable restrooms, hydro excavation) = market timing confirmed; "27,000+ grease trap cleaning businesses with same routing + compliance pattern" explicitly named as white space; Blanche Agency analysis rates grease trap as highest on "unexploited vertical SaaS" filter; FieldCommandOS $29.99/mo for inspection niche = price point validation; speed to market 3-4 weeks; LTD $299-499 for solo operator; zero VC attention; zero modern software competition; Sources: getroutehouse.com/news/17-trade-editions, blanche.agency/en/blog/unsexy-vertical-saas-playbook-boring-industries-b2b |
+| 2026-12-03 | 85/105 | reddit-2026-12-03 | ↑2: SINGLE-source — Reddit: grease trap compliance pain explicitly named — mobile manifest app requested directly by operators; two-sided pull confirmed (restaurants need FOG compliance docs, service companies need efficient routing); liquid waste expansion adjacency reconfirmed; $39/mo or $149 LTD targeting 1-5 truck operators; Sources: reddit-2026-12-03 |

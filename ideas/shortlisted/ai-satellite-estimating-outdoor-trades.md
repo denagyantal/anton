@@ -4,7 +4,7 @@ description: Satellite imagery + polygon measurement + auto-pricing for lawn car
 type: shortlisted
 ---
 
-# AI Satellite Estimating for Outdoor Trades — Score: 84/105
+# AI Satellite Estimating for Outdoor Trades — Score: 85/105
 
 **Verdict**: BUILD
 **Tier**: 1 (Strong Opportunity)
@@ -114,3 +114,4 @@ EagleView (roofing satellite measurement, ~$1B revenue) and Hover have proven th
 | Date | Score | Sources | Notes |
 |------|-------|---------|-------|
 | 2026-08-18 | 84/105 | trends-2026-08-18 | First identified — Trend Spotter: Deep Lawn AI estimating emerging for lawn care; EagleView + Hover prove satellite measurement at scale; roofing niche crowded but lawn/pest/window/gutter wide open; Google Maps Static API makes build accessible; outdoor trade operators are deal-seekers on AppSumo; "early" market timing = first-mover opportunity |
+| 2026-12-03 | 85/105 | trends-2026-12-03, hn-indiehackers-2026-12-03 | ↑1: DUAL-source — Trends: Handoff AI (YC W25) for construction estimation + Rebar $14M + 14+ YC construction startups in 2026 = market timing confirmed; photo-to-estimate gap in electrical/flooring reconfirmed; Handoff AI validates AI estimation concept at YC level; HN/IH: construction estimation AI wave confirms category heating up; score 85/105; Sources: trends-2026-12-03, hn-indiehackers-2026-12-03 |
