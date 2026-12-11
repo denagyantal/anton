@@ -116,3 +116,4 @@ Existing FSM tools (Jobber, ServiceTitan, Housecall Pro) don't have fast on-site
 | Date | Score | Sources | Notes |
 |------|-------|---------|-------|
 | 2026-12-09 | 87/105 | reddit | First identified — builder validated MVP with real revenue in 3 weeks; DonePacket Android launch = multi-player signal; highest build feasibility score (5/5) of any Tier 1 idea today |
+| 2026-12-11 | 88/105 | reddit-2026-12-11, hn-indiehackers-2026-12-11 | ↑1: DUAL-source — Reddit: contractor change order and unapproved scope pain reconfirmed across r/Contractor, r/sweatystartup; HN/IH: builder doing change order capture as standalone tool = multi-player signal strengthened; PRD already completed (BMAD pipeline active); DonePacket confirmed as main direct-stage competitor; score ↑1 to 88/105; NOTE: BMAD pipeline active — PRD at _bmad-output/planning-artifacts/prd-contractor-change-order-capture.md |
