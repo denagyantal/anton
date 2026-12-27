@@ -103,3 +103,4 @@ D2D sales teams have a 3-party structure that spreadsheets and email cannot hand
 | Date | Score | Sources | Notes |
 |------|-------|---------|-------|
 | 2026-12-01 | 84/105 | hn-indiehackers-2026-12-01 | First identified — dashp $100K ARR ($0 employees, 3+ years) validated D2D commission tracking in pest control; same structure in solar (10x TAM), security, roofing; "pay anxiety" = #1 retention pain for D2D reps; real-time earnings dashboard confirmed as core product |
+| 2026-12-27 | 84/105 | hn-indiehackers | DASHP Starter Story feature: $100K ARR, solo founder, bootstrapped, no employees — model to clone for solar/roofing adjacent verticals; "operator turns SaaS" pattern confirmed as repeating across trades verticals; door-to-door solar/roofing teams = same commission anxiety problem, no DASHP equivalent |
